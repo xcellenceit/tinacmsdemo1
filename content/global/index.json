@@ -17,12 +17,12 @@
         "label": "About"
       },
       {
-        "href": "/posts",
-        "label": "Blog"
-      },
-      {
         "href": "coreideology",
         "label": "Core Ideology"
+      },
+      {
+        "href": "/posts",
+        "label": "Blog"
       }
     ]
   },
