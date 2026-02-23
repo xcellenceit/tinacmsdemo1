@@ -19,6 +19,10 @@
       {
         "href": "/posts",
         "label": "Blog"
+      },
+      {
+        "href": "coreideology",
+        "label": "Core Ideology"
       }
     ]
   },
